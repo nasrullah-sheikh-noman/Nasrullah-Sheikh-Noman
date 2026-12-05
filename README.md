@@ -320,11 +320,7 @@ SDLC | Agile & Scrum | Requirements Engineering | Software Architecture | Design
   <img align="right" height="350" width="350" src="readme.gif" alt="Banner" />
 </div> -->
 
-<!-- binary animation -->
-<!-- <p align = 'right'>
-  <img align='right' src="readme.gif" width="36%" height="320">
-</p> -->
-
+<!-- Coding working animation -->
 <div id="header" align="center">
   <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExNGswcnd3MjNub3hyczlkNjhnaDgxdG91bnQ3YzM4NDR6dmtvMWNqaSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/L1R1tvI9svkIWwpVYr/giphy.gif"/>
 </div>
