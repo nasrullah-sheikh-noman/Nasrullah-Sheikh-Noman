@@ -325,6 +325,11 @@ SDLC | Agile & Scrum | Requirements Engineering | Software Architecture | Design
   <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExNGswcnd3MjNub3hyczlkNjhnaDgxdG91bnQ3YzM4NDR6dmtvMWNqaSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/L1R1tvI9svkIWwpVYr/giphy.gif"/>
 </div>
 
+<!-- border line-->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:00C9FF,100:0072FF&height=3&section=header" width="100%"/>
+</p>
+
 ## 📝 Latest Articles
 
 > 🚀 **Next.js in 2026: Why It Remains the Go-To Framework for Modern Web Applications**
