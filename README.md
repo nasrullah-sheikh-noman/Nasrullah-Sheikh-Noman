@@ -13,7 +13,6 @@
 <!-- Animation -->
 <!-- <p align="center"><img src="https://media0.giphy.com/media/qoJ9sZu2Xui9a/giphy.gif?cid=790b7611e22f6254c02681c2979b70854fd28dacb176001c&rid=giphy.gif&ct=g" height="200" width="200"/></p> -->
 
-
 <h1 align="center">Nasrullah Sheikh Noman</h1>
 <h3 align="center">Full Stack Developer | Frontend Engineer | Software Developer | Competitive Programmer</h3>
 
