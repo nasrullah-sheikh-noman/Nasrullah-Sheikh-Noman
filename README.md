@@ -79,7 +79,6 @@ Full Stack Development | Frontend Engineering | API Development
 ### 🏗️ Software Engineering:
 SDLC | Agile & Scrum | Requirements Engineering | Software Architecture | Design Patterns | SOLID Principles | Clean Code & Refactoring | Debugging
 
-
 ---
 
 ### 🦖 Programming Languages
