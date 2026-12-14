@@ -1,4 +1,4 @@
-<!-- Target Knowledge Domain Structure
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/5df32bf6-2418-4fa1-98b4-e3d9613a7d46" /><!-- Target Knowledge Domain Structure
 1: 🖥️ Programming: SPL, FP, OOP, Database Programming
 2: 🧠 Computer Science: DSA, Discrete Mathematics, DBMS, OS, CN
 3: 🧩 Problem Solving: CP, Algorithm Design & Analysis, DP
@@ -77,7 +77,7 @@ Competitive Programming (CP) | Algorithm Design & Analysis | Dynamic Programming
 Full Stack Development | Frontend Engineering | API Development
 
 ### 🏗️ Software Engineering:
-SDLC | Agile & Scrum | Requirements Engineering | Software Architecture | Design Patterns | SOLID Principles | Clean Code & Refactoring | Debugging
+SDLC | Agile & Scrum | Requirements Engineering | Software Architecture | Design Patterns | SOLID Principles | Clean Code & Refactoring | Software Testing
 
 ---
 
