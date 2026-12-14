@@ -77,7 +77,7 @@ Competitive Programming (CP) | Algorithm Design & Analysis | Dynamic Programming
 Full Stack Development | Frontend Engineering | API Development
 
 ### 🏗️ Software Engineering:
-SDLC | Agile & Scrum | Requirements Engineering | Software Architecture | Design Patterns | SOLID Principles | Clean Code & Refactoring | Software Testing
+SDLC | Requirements Engineering | Software Architecture | Design Patterns | SOLID Principles | Clean Code & Refactoring | Software Testing
 
 ---
 
