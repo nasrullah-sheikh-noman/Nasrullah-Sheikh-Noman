@@ -341,7 +341,6 @@ SDLC | Requirements Engineering | Software Architecture | Design Patterns | SOLI
 > 📖 Read on DEV.to →
 > https://dev.to/ns_noman/mongodb-query-practice-guide-with-real-job-portal-dataset-5e92
 
-
 <br/>
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=rounded&color=0:4FACFE,100:00F2FE&height=40&section=header" width="100%"/>
