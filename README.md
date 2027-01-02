@@ -68,7 +68,7 @@ I build modern, responsive, and user-friendly web applications using Next.js, Ty
 Structured Programming (SPL) | Functional Programming (FP) | Object-Oriented Programming (OOP) | Database programming
 
 ### 🧠 Computer Science:
-Data Structures & Algorithms (DSA) | Discrete Mathematics | Database Management Systems (DBMS) | Operating Systems (OS) | Computer Networks (CN)
+Data Structures & Algorithms (DSA) | Discrete Mathematics | Database Management Systems (DBMS) | Operating Systems (OS) | Computer Networks (CN) | Compiler
 
 ### 🧩 Problem Solving:
 Competitive Programming (CP) | Algorithm Design & Analysis | Dynamic Programming (DP)
